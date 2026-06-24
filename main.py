@@ -9,11 +9,11 @@ class Player():
         self.average_score = 0
         self.performance_type = ""
         
-    @staticmethod
+    @classmethod
     def calculate_average(self):
         self.average_score = self.speed_score * 0.3 + self.technique_score * 0.4 + self.goal_score * 0.3
-        
-    @staticmethod
+    
+    @classmethod
     def classify_performance(self):
         if self.average_score < 5:
             self.performance_type = "Dự bị yếu"
